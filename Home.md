@@ -1,1 +1,3 @@
-Welcome to the pyconindia wiki!
+Welcome to the PyCon India wiki!
+
+* [[Publicity2014]]
