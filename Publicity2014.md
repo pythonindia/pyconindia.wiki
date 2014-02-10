@@ -29,3 +29,6 @@ Need to find all GNU/Linux user groups and other technical groups in India.
   (http://in.pycon.org/2013/python-month)
 * Include other engineering colleges in Bangalore ?
 
+## Automation
+
+* Need a script to send mail mailing lists and individuals
