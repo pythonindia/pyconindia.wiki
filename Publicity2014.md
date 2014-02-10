@@ -15,3 +15,9 @@
 * Mumbai
 * National Capital Region
 * Pune
+
+## Other Contact Points
+
+* Inform previous year attendees listed doattend.com
+  (Who can provide this information)
+
