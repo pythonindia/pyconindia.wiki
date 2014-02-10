@@ -23,3 +23,9 @@ Need to find all GNU/Linux user groups and other technical groups in India.
 * Inform previous year attendees listed doattend.com
   (Who can provide this information)
 
+## Offline publicity
+
+* A banner to distribute to colleges where Python month organized last year
+  (http://in.pycon.org/2013/python-month)
+* Include other engineering colleges in Bangalore ?
+
