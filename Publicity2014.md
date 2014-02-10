@@ -16,6 +16,8 @@
 * National Capital Region
 * Pune
 
+Need to find all GNU/Linux user groups and other technical groups in India.
+
 ## Other Contact Points
 
 * Inform previous year attendees listed doattend.com
