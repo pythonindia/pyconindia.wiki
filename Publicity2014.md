@@ -43,6 +43,7 @@ GNU/Linux user groups and other technical groups in India.
 * http://datameet.org
 * http://odc.datameet.org
 * http://openbangalore.org
+* http://pizzahackers.org/
 
 ## Other Contact Points
 
