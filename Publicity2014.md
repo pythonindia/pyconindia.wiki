@@ -18,7 +18,26 @@
 * National Capital Region ncr-python.in@python.org
 * Pune pythonpune@googlegroups.com
 
-Need to find all GNU/Linux user groups and other technical groups in India.
+GNU/Linux user groups and other technical groups in India.
+
+* http://in.pycon.org/2013/
+* http://www.plug.org.in/
+* http://dgplug.org/intro/
+* https://groups.google.com/forum/#!forum/nitdgplug
+* http://www.mkti.in/
+* http://www.lug-iitd.org/
+* http://ilugc.in/
+* http://www.ae.iitm.ac.in/mailman/listinfo/ilugc
+* http://tech.groups.yahoo.com/group/ilug-goa/
+* https://groups.google.com/forum/#!forum/ilug-tvm
+* http://fci.wikia.com/wiki/Main_Page
+* http://www.ilug-cal.info/
+* http://geohackers.in/
+* http://fossevents.in/
+* http://smc.org.in 
+* http://datameet.org
+* http://odc.datameet.org
+* http://openbangalore.org
 
 ## Other Contact Points
 
