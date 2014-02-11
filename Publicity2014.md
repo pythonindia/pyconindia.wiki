@@ -34,3 +34,12 @@ Need to find all GNU/Linux user groups and other technical groups in India.
 ## Automation
 
 * Need a script to send mail mailing lists and individuals
+
+## Team Members
+
+* Baiju Muthukadan
+* Krace Kumar
+* Kiran Gangadharan
+* Sanket Saurav
+
+## Baiju's Notes
