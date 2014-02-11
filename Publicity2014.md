@@ -8,10 +8,14 @@
 
 ### Mailing Lists
 
-* Bangalore
-* Chennai
-* Hyderabad
-* Kerala
+Should we post to user groups outside India ?
+
+#### Python User Groups
+
+* Bangalore bangpypers@python.org
+* Chennai chennaipy@python.org
+* Hyderabad hyderabadpython@googlegroups.com
+* Kerala python-kerala@googlegroups.com
 * Mumbai
 * National Capital Region
 * Pune
