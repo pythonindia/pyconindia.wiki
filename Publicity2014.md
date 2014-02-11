@@ -1,5 +1,10 @@
 # PyCon India 2014 Publicity
 
+## TODO List
+
+* Send "Call for Sponsors" mails to mailing lists (Baiju)
+* Send invitation mails to previous year attendees (Kiran)
+
 ## News Update Locations
 
 * http://twitter.com/pyconindia
