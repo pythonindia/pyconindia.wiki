@@ -8,17 +8,15 @@
 
 ### Mailing Lists
 
-Should we post to user groups outside India ?
-
 #### Python User Groups
 
 * Bangalore bangpypers@python.org
 * Chennai chennaipy@python.org
 * Hyderabad hyderabadpython@googlegroups.com
 * Kerala python-kerala@googlegroups.com
-* Mumbai
-* National Capital Region
-* Pune
+* Mumbai 
+* National Capital Region ncr-python.in@python.org
+* Pune pythonpune@googlegroups.com
 
 Need to find all GNU/Linux user groups and other technical groups in India.
 
