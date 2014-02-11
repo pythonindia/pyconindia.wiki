@@ -48,16 +48,13 @@ GNU/Linux user groups and other technical groups in India.
 * http://openbangalore.org
 * http://pizzahackers.org/
 
-## Other Contact Points
-
-* Inform previous year attendees listed doattend.com
-  (Who can provide this information)
-
 ## Offline publicity
 
-* A banner to distribute to colleges where Python month organized last year
-  (http://in.pycon.org/2013/python-month)
-* Include other engineering colleges in Bangalore ?
+### PyCon college banner (size A3)
+
+This is to distribute to colleges where Python Month 2014 is going to be organized this year.
+The PythonMonth'14 will be conducted before PyCON India.  The banner can be send to the
+volunteer who is going to college for conducting workshop.
 
 ## Automation
 
