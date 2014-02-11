@@ -14,7 +14,7 @@
 * Chennai chennaipy@python.org
 * Hyderabad hyderabadpython@googlegroups.com
 * Kerala python-kerala@googlegroups.com
-* Mumbai 
+* Mumbai mumpy@googlegroups.com
 * National Capital Region ncr-python.in@python.org
 * Pune pythonpune@googlegroups.com
 
