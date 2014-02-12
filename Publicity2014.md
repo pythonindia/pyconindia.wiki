@@ -9,7 +9,7 @@
 * [Done] Send "Call for Proposals" mails to mailing lists (Baiju)
 * "Call for Proposal" reminder on first week of March (Baiju)
 * Create a tool to automatically post funnel entries to twitter and Facebook (Sanket)
-* A3 sized poster for colleges - Need to find a person to design.
+* A3 sized poster for colleges - (Sanket)
 * Send emails to Python Weekly, PyCoders Weekly (Baiju)
   (Send mail to both these news letters - follow up on last week of Feb)
 
