@@ -6,7 +6,8 @@
   (Mentioned about this in the CFP mail send on 12th Feb
   Send another mail exclusively for this on last week of  Feb)
 * Send invitation mails to previous year attendees (Kiran)
-* Send "Call for Proposals" mails to mailing lists (Baiju)
+* [Done] Send "Call for Proposals" mails to mailing lists (Baiju)
+* "Call for Proposal" reminder on first week of March (Baiju)
 * Create a tool to automatically post funnel entries to twitter and Facebook (Sanket)
 * A3 sized poster for colleges - Need to find a person to design.
 * Send emails to Python Weekly, PyCoders Weekly (Baiju)
