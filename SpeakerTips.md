@@ -5,6 +5,7 @@
 * http://www.craigkerstiens.com/2012/06/19/pro-tips-for-conference-talks/
 * https://us.pycon.org/2014/speaking/proposal_advice/
 * https://us.pycon.org/2014/speaking/proposal-resources/
+* http://zachholman.com/posts/slide-design-for-developers/
 
 ## For reviewers
 
