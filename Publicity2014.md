@@ -17,11 +17,15 @@
 
 * http://twitter.com/pyconindia
 * https://www.facebook.com/PyConIndia
-* http://in.pycon.org/blog (?)
+* http://in.pycon.org/blog (Who has access here ?)
+* https://plus.google.com/109981505308049478277/posts (Who has access here ?)
 
 ### Mailing Lists
 
 #### Python User Groups
+
+The lists already subscribed is listed here (Source of truth for now)
+https://github.com/pythonindia/pyconindia/blob/master/mails/2014-02-12-call-for-proposals.cfg
 
 * Bangalore bangpypers@python.org
 * Chennai chennaipy@python.org
@@ -33,25 +37,24 @@
 
 GNU/Linux user groups and other technical groups in India.
 
-* http://in.pycon.org/2013/
 * http://www.plug.org.in/
 * http://dgplug.org/intro/
 * https://groups.google.com/forum/#!forum/nitdgplug
-* http://www.mkti.in/
+* http://www.mkti.in/ - Couldn't find mailing list
 * http://www.lug-iitd.org/
 * http://ilugc.in/
 * http://www.ae.iitm.ac.in/mailman/listinfo/ilugc
 * http://tech.groups.yahoo.com/group/ilug-goa/
 * https://groups.google.com/forum/#!forum/ilug-tvm
-* http://fci.wikia.com/wiki/Main_Page
+* http://fci.wikia.com/wiki/Main_Page - Couldn't find mailing list
 * http://www.ilug-cal.info/
-* http://geohackers.in/
-* http://fossevents.in/
+* http://geohackers.in/ - Couldn't find mailing list
+* http://fossevents.in/ - Couldn't find mailing list
 * http://smc.org.in 
 * http://datameet.org
-* http://odc.datameet.org
-* http://openbangalore.org
-* http://pizzahackers.org/
+* http://odc.datameet.org - Couldn't find mailing list
+* http://openbangalore.org - Couldn't find mailing list
+* http://pizzahackers.org/ - Couldn't find mailing list
 
 ## Offline publicity
 
@@ -63,7 +66,10 @@ volunteer who is going to college for conducting workshop.
 
 ## Automation
 
-* Need a script to send mail mailing lists and individuals
+* There is a script named "publicitymail" designed to work with Gmail here
+  https://github.com/pythonindia/pyconindia
+  (Baiju is handling sending mails to user groups as this requires subscriptions to
+   all mailing lists)
 
 ## Team Members
 
