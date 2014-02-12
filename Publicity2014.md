@@ -7,6 +7,7 @@
 * Send "Call for Proposals" mails to mailing lists (Baiju)
 * Create a tool to automatically post funnel entries to twitter and Facebook (Sanket)
 * A3 sized poster for colleges - Need to find a person to design.
+* Send emails to Python Weekly, PyCoders Weekly
 
 ## News Update Locations
 
