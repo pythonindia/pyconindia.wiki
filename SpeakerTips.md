@@ -9,6 +9,7 @@
 * http://gazit.me/2012/12/05/designing-presentations.html
 * http://www.roguelynn.com/words/crap-im-speaking/
 * https://news.ycombinator.com/item?id=4871633
+* http://www.gardencityruby.org/blog/tips-for-speakers/
 
 ## For reviewers
 
