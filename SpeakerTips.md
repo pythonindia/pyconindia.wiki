@@ -1,6 +1,8 @@
 # Speaker Tips
 
+* http://speaking.io/
 * http://speakup.io/
+* http://weareallaweso.me/for_speakers/
 * [How to Give a Python Talk](http://blip.tv/pycon-us-videos-2009-2010-2011/how-to-give-a-python-talk-1956841)
 * http://www.craigkerstiens.com/2012/06/19/pro-tips-for-conference-talks/
 * https://us.pycon.org/2014/speaking/proposal_advice/
