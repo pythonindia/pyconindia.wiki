@@ -1,6 +1,6 @@
 ----Intro & background ----
 
-PyCon India (http://in.pycon.org/2014/) is happening from Sep 26 to Sep 28. Call for proposals is open for some time and ends on 30th May. Already 65 proposals !. You can propose a talk (http://in.pycon.org/funnel/2014/) in any one of the following topics core python, embedded python, infrastructure, web developments. Also you can propose hands on workshop.
+The 2014 edition of PyCon India is being organized from Sep 26 at Bangalore. More detail at http://in.pycon.org/2014/. Call for proposals will end on 30th May. And while there are already a large number of proposals received, we would like to attract a few more fantastic session ideas. You can propose a talk (http://in.pycon.org/funnel/2014/) in any one of the following topics Core Python, Embedded Python, Infrastructure, Web Development etc. We are also interested in proposals for hands-on workshops.
 
-Here is a list of resources for making the proposal better (also speaking) https://github.com/pythonindia/pyconindia/wiki/SpeakerTips. Please feel free to write to us for any doubts.
+If you are interested, here is a list of resources for turning out an eye-catching and hopefully popular proposal https://github.com/pythonindia/pyconindia/wiki/SpeakerTips. For more queries please feel free to write to us.
 
